@@ -16,14 +16,12 @@ In `assets/backend/src/main.js`:
 
 `import '@/styles/app.scss'`
 
-
-and finally change
-
-`assets/backend/src/styles/app.scss`
+In `assets/backend/src/styles/app.scss`:
 
 ```scss
 
 $fa-font-path: "../../public/fonts";
+@import "~villain-editor/dist/villain-editor.css"; # change
 
 ```
 
