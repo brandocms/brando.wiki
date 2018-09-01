@@ -10,6 +10,20 @@ $ rm -rf .babelrc
 $ cp ../../../drma/assets/backend/* .
 $ mv styles src
 $ mv static public
+````
+
+In `assets/backend/src/main.js`:
+
+`import '@/styles/app.scss'`
 
 
+and finally change
+
+`assets/backend/src/styles/app.scss`
+
+```scss
+
+$fa-font-path: "../../public/fonts";
+
+```
 
