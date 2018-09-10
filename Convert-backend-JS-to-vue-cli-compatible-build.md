@@ -1,5 +1,3 @@
-## Convert backend JS to vue-cli compatible build
-
 ```bash
 $ mix deps.update brando
 $ cd assets/backend
