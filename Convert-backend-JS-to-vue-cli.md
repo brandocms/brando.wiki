@@ -3,10 +3,7 @@
 ```bash
 $ mix deps.update brando
 $ cd assets/backend
-$ rm -rf node_modules
-$ rm -rf build
-$ rm -rf config
-$ rm -rf .babelrc
+$ rm -rf node_modules build config .babelrc
 $ cp ../../../drma/assets/backend/* .
 $ mv styles src
 $ mv static public
